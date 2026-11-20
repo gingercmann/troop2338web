@@ -911,3 +911,57 @@ td.text-left:has(.cke_chrome) {
     display: block !important;
     min-height: 300px !important;
 }
+
+/* ============================== */
+/* MOBILE MENU WIDTH & USABILITY  */
+/* ============================== */
+@media (max-width: 900px) {
+  .navmenu {
+    width: 82vw !important;
+    max-width: 300px !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    border-radius: 0 12px 12px 0 !important;
+    padding: 8px !important;
+  }
+
+  .navmenu ul {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+
+  .navmenu li {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .navmenu > ul > li > a,
+  .navmenulower > ul > li > a,
+  .navmenulower2 > ul > li > a,
+  .navmenulower3 > ul > li > a {
+    font-size: 1rem !important;
+    line-height: 1.35 !important;
+    padding: 10px 12px !important;
+    margin-bottom: 4px !important;
+    border-radius: 6px !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+
+  .navmenulower,
+  .navmenulower2,
+  .navmenulower3 {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding-left: 10px !important;
+  }
+
+  .navtools {
+    max-width: 85vw !important;
+    box-sizing: border-box !important;
+  }
+}
